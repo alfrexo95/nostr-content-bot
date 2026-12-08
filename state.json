@@ -45,14 +45,16 @@
   "https://bitcoinmagazine.com/news/dormant-2009-bitcoin-wallets-move-800-btc",
   "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
   "https://bitcoinmagazine.com/videos/mark-moss-all-signs-point-to-a-bottom-with-bitcoin-post-quantum-fix-underway",
-  "https://www.criptonoticias.com/mercados/bitcoin-pierde-60-desde-su-maximo-historico-cae-precio/"
+  "https://www.criptonoticias.com/mercados/bitcoin-pierde-60-desde-su-maximo-historico-cae-precio/",
+  "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200",
+  "https://git.iris.to/"
  ],
- "n": 23,
+ "n": 24,
  "idx": {
   "curiosity": 9,
   "joke": 6,
   "tip": 6,
-  "ask": 2
+  "ask": 3
  },
  "goal_id": "88bae13387ff6a8aaa41c38d4fb94403fea168c2704b28edb02bd56fe72b2b5a",
  "img_idx": 5

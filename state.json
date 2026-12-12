@@ -49,12 +49,14 @@
   "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200",
   "https://git.iris.to/",
   "https://bitcoinmagazine.com/videos/bitcoin-fires-back-at-cloudflare-ceo-with-reported-widespread-outages",
-  "https://bitcoinops.org/en/newsletters/2026/11/27/"
+  "https://bitcoinops.org/en/newsletters/2026/11/27/",
+  "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
+  "https://bitcoinist.com/bitcoin-supply-in-loss-61-percent/"
  ],
- "n": 25,
+ "n": 26,
  "idx": {
   "curiosity": 10,
-  "joke": 6,
+  "joke": 7,
   "tip": 6,
   "ask": 3
  },

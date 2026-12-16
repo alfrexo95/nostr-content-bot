@@ -53,11 +53,13 @@
   "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
   "https://bitcoinist.com/bitcoin-supply-in-loss-61-percent/",
   "https://www.coindesk.com/markets/2026/12/10/bitcoin-has-bounced-from-its-lows-but-history-suggests-the-recovery-could-take-months",
-  "https://bitcoinops.org/en/podcast/2026/11/10/"
+  "https://bitcoinops.org/en/podcast/2026/11/10/",
+  "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales",
+  "https://ptrinh.github.io/freeport/"
  ],
- "n": 27,
+ "n": 28,
  "idx": {
-  "curiosity": 10,
+  "curiosity": 11,
   "joke": 7,
   "tip": 7,
   "ask": 3

@@ -55,12 +55,14 @@
   "https://www.coindesk.com/markets/2026/12/10/bitcoin-has-bounced-from-its-lows-but-history-suggests-the-recovery-could-take-months",
   "https://bitcoinops.org/en/podcast/2026/11/10/",
   "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales",
-  "https://ptrinh.github.io/freeport/"
+  "https://ptrinh.github.io/freeport/",
+  "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+  "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/8"
  ],
- "n": 28,
+ "n": 29,
  "idx": {
   "curiosity": 11,
-  "joke": 7,
+  "joke": 8,
   "tip": 7,
   "ask": 3
  },

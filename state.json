@@ -61,14 +61,16 @@
   "https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551",
   "https://soapbox.pub/armada",
   "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
-  "https://www.criptonoticias.com/regulacion/ofensiva-china-contra-bitcoin-ahora-apunta-a-fabricantes/"
+  "https://www.criptonoticias.com/regulacion/ofensiva-china-contra-bitcoin-ahora-apunta-a-fabricantes/",
+  "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
+  "https://soapbox.pub/blog/comparing-protocols"
  ],
- "n": 31,
+ "n": 32,
  "idx": {
   "curiosity": 12,
   "joke": 8,
   "tip": 8,
-  "ask": 3
+  "ask": 4
  },
  "goal_id": "88bae13387ff6a8aaa41c38d4fb94403fea168c2704b28edb02bd56fe72b2b5a",
  "img_idx": 6
